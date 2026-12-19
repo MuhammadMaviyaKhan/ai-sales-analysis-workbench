@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn
+pandas>=2.2,<3
+httpx
+python-multipart
+python-dotenv
+pytest

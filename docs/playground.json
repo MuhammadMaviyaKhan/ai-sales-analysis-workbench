@@ -1,0 +1,36 @@
+{
+  "question": "Which product line lost the most shipped sales from September to October 2025?",
+  "search": false,
+  "rows": [
+    {
+      "ORDERDATE": "2025-09-01",
+      "PRODUCTLINE": "Classic Cars",
+      "SALES": 1000,
+      "STATUS": "Shipped"
+    },
+    {
+      "ORDERDATE": "2025-10-01",
+      "PRODUCTLINE": "Classic Cars",
+      "SALES": 700,
+      "STATUS": "Shipped"
+    },
+    {
+      "ORDERDATE": "2025-10-01",
+      "PRODUCTLINE": "Classic Cars",
+      "SALES": 300,
+      "STATUS": "Cancelled"
+    },
+    {
+      "ORDERDATE": "2025-09-01",
+      "PRODUCTLINE": "Motorcycles",
+      "SALES": 820,
+      "STATUS": "Shipped"
+    },
+    {
+      "ORDERDATE": "2025-10-01",
+      "PRODUCTLINE": "Motorcycles",
+      "SALES": 980,
+      "STATUS": "Shipped"
+    }
+  ]
+}

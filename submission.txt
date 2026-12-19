@@ -1,0 +1,5 @@
+Student Full Name: Maviya Abbas Hussaini
+
+Project: AI Sales Analysis Workbench
+
+GitHub Repository: https://github.com/MuhammadMaviyaKhan/ai-sales-analysis-workbench
